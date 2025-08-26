@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>{% block title %}Gestor de Vuelos{% endblock %}</title>
+  </head>
+  <body style="font-family: system-ui, sans-serif; margin: 24px;">
+    <h1 style="margin-bottom: 8px;">Gestor de Vuelos – Rionegro</h1>
+    <nav style="margin-bottom:16px;">
+      <a href="{% url 'home' %}">Inicio</a> ·
+      <a href="{% url 'create_flight' %}">Registrar vuelos</a> ·
+      <a href="{% url 'list_flights' %}">Listar vuelos</a> ·
+      <a href="{% url 'flight_stats' %}">Estadísticas</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+  </body>
+</html>
